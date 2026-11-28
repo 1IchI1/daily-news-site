@@ -1,0 +1,216 @@
+{
+  "date": "2026-11-29",
+  "updated_at": "2026-11-29T06:03:25+09:00",
+  "status": "28日報道9件。英国当局の一次資料確認済み、その他は報道中心。GitHub Trending日次・週次は取得制限で未確認。",
+  "summary": [
+    "自民党が第3子以降1000万円給付を提言案に盛り込んだとの報道。",
+    "台湾地方選で与党が勢力を拡大、台北は野党が維持。",
+    "英国の行政サービスでサイバー障害、定期給付は維持。"
+  ],
+  "articles": [
+    {
+      "id": "2026-11-29-01",
+      "category": "国内政治・政策",
+      "date": "2026-11-28",
+      "title": "自民、第3子以降1000万円給付を提言案に",
+      "summary": "27日に党の会議で案をまとめたと28日にテレビ朝日が報道。",
+      "background": "人口総合戦略に向けた党の提案。",
+      "importance": "少子化対策",
+      "japan_impact": "家計支援の制度設計に関係。",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "政府決定ではなく財源・対象は未確定。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205431.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-02",
+      "category": "経済・金融",
+      "date": "2026-11-28",
+      "title": "米株、AI関連銘柄を中心に反発",
+      "summary": "27日の短縮取引でS&P500が1.60％、NASDAQが2.31％上昇したと28日に報道。",
+      "background": "11月の下落後の反発。",
+      "importance": "金融市場",
+      "japan_impact": "日本の半導体関連市場にも関係する指標。",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "長期回復を示すものではない。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.financialexpress.com/market/global-markets/ai-stocks-bounce-back-nvidia-micron-and-sandisk-lead-stock-market-rebound/4395797/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-03",
+      "category": "経済・金融",
+      "date": "2026-11-28",
+      "title": "中国で低価格ダウン衣料に需要",
+      "summary": "28日のReuters報道では低価格帯の冬物衣料が売れている。",
+      "background": "雇用や所得への不安を背景とする消費動向の取材。",
+      "importance": "中国消費",
+      "japan_impact": "中国向け消費財の需要を考える材料。",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "個別商品から経済全体を断定できない。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/video/watch/idRW164027112026RP1/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-04",
+      "category": "国際・地政学",
+      "date": "2026-11-28",
+      "title": "台湾地方選、与党が勢力拡大も台北は野党維持",
+      "summary": "28日の地方選で民進党が支配自治体を増やし、台北では国民党現職が勝利したと報道。",
+      "background": "選挙戦では交通や環境など地域課題が中心だった。",
+      "importance": "東アジア政治",
+      "japan_impact": "台湾情勢を把握する材料。",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "総統選や対中政策の帰結は未確定。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/"
+        },
+        {
+          "label": "報道",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000551322.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-05",
+      "category": "国際・地政学",
+      "date": "2026-11-28",
+      "title": "アルバニアで反政府デモが衝突に",
+      "summary": "28日、首相辞任を求める学生主導の抗議で衝突が起きたとReutersが報道。",
+      "background": "数カ月続く抗議活動の一環。",
+      "importance": "政治安定",
+      "japan_impact": "直接的影響は未確認。",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "今後の政局は不明。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/world/student-led-protest-albania-turns-violent-2026-11-28/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-06",
+      "category": "社会・産業",
+      "date": "2026-11-28",
+      "title": "日本の航空業界、2030年前後の操縦士不足に備え",
+      "summary": "28日のSCMP報道によると、航空各社は採用・訓練を強化している。",
+      "background": "退職者増加と観光需要が背景。",
+      "importance": "交通インフラ",
+      "japan_impact": "国内航空の人材確保に関係。",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "将来の不足規模や欠航は確定していない。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.scmp.com/week-asia/economics/article/3376089/japans-airlines-brace-looming-2030-problem-pilot-shortages"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-07",
+      "category": "社会・産業",
+      "date": "2026-11-28",
+      "title": "フランスで生活費や女性への暴力を巡る抗議",
+      "summary": "28日、パリなどで抗議が行われ、前週より参加者が減ったとReutersが報道。",
+      "background": "生活費や学生の権利も争点。",
+      "importance": "社会動向",
+      "japan_impact": "国内への直接影響は未確認。",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "政策変更は確認されていない。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/video/watch/idRW194828112026RP1/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-08",
+      "category": "テクノロジー",
+      "date": "2026-11-28",
+      "title": "英国の年金・給付関連オンラインサービスにサイバー障害",
+      "summary": "28日のReuters報道。英DWPは27日に一部サービスを予防的に停止し、定期給付・年金支払いは影響なしと発表。",
+      "background": "北アイルランド当局によると不審活動は26日に検知。",
+      "importance": "行政サービスの継続性",
+      "japan_impact": "行政システムの障害対応を考える材料。",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "サービス継続計画と代替窓口の確認材料。",
+      "caveats": "侵入経路や情報流出の有無は未確認。",
+      "sources": [
+        {
+          "label": "当局発表",
+          "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+        },
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/business/finance/uk-pensions-department-says-it-was-targeted-cyberattack-2026-11-28/"
+        },
+        {
+          "label": "当局発表",
+          "url": "https://www.communities-ni.gov.uk/news/dfc-statement-dwp-online-services"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-09",
+      "category": "テクノロジー",
+      "date": "2026-11-28",
+      "title": "Googleの計算資源追加利用に関心とマスク氏が主張",
+      "summary": "28日、マスク氏がGoogleはSpaceXの計算能力の追加利用に関心を持つとXに投稿したとReutersが報道。",
+      "background": "AI計算基盤の供給を巡る発言。",
+      "importance": "AIインフラ",
+      "japan_impact": "国内の計算資源調達にも関連する話題。",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "Google側の確認や契約条件はない。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/"
+        }
+      ]
+    }
+  ],
+  "overseas_trends": [
+    {
+      "title": "行政のサイバー耐性",
+      "summary": "28日のReuters報道。英DWPは27日に一部サービスを予防的に停止し、定期給付・年金支払いは影響なしと発表。",
+      "japan_comparison": "日本の行政サービスでも継続性と代替手段が比較論点。",
+      "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+    },
+    {
+      "title": "航空人材",
+      "summary": "28日のSCMP報道によると、航空各社は採用・訓練を強化している。",
+      "japan_comparison": "世界的な人材不足に加え、日本では人口高齢化が課題と報じられた。",
+      "url": "https://www.scmp.com/week-asia/economics/article/3376089/japans-airlines-brace-looming-2030-problem-pilot-shortages"
+    },
+    {
+      "title": "消費の価格志向",
+      "summary": "28日のReuters報道では低価格帯の冬物衣料が売れている。",
+      "japan_comparison": "日本との定量比較は未実施。",
+      "url": "https://www.reuters.com/video/watch/idRW164027112026RP1/"
+    }
+  ],
+  "github_trending": []
+}
