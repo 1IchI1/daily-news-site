@@ -1,216 +1,246 @@
 {
-  "date": "2026-11-29",
-  "updated_at": "2026-11-29T06:03:25+09:00",
-  "status": "28日報道9件。英国当局の一次資料確認済み、その他は報道中心。GitHub Trending日次・週次は取得制限で未確認。",
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T06:04:09+09:00",
+  "status": "29日報道・発表8件。OPEC一次資料確認。AI・重大脆弱性候補確認済み、セキュリティは週次続報。GitHub日次5件、週次取得不可。",
   "summary": [
-    "自民党が第3子以降1000万円給付を提言案に盛り込んだとの報道。",
-    "台湾地方選で与党が勢力を拡大、台北は野党が維持。",
-    "英国の行政サービスでサイバー障害、定期給付は維持。"
+    "OPECプラスが2027年の生産水準決定を先送り。",
+    "自民党の高齢者定義見直し提言案が報道。",
+    "スペイン総選挙で右派過半数の可能性との調査。"
   ],
   "articles": [
     {
-      "id": "2026-11-29-01",
+      "id": "2026-11-30-01",
       "category": "国内政治・政策",
-      "date": "2026-11-28",
-      "title": "自民、第3子以降1000万円給付を提言案に",
-      "summary": "27日に党の会議で案をまとめたと28日にテレビ朝日が報道。",
-      "background": "人口総合戦略に向けた党の提案。",
-      "importance": "少子化対策",
-      "japan_impact": "家計支援の制度設計に関係。",
-      "investment_impact": "個別企業の業績への影響は未確定。",
-      "work_impact": "具体的な業務影響は未確認。",
-      "caveats": "政府決定ではなく財源・対象は未確定。",
+      "date": "2026-11-29",
+      "title": "高齢者の定義見直し、自民党提言案",
+      "summary": "29日のテレビ朝日報道によると、27日の党会合で65歳以上という定義を70歳または75歳に引き上げる検討を提言案に盛り込んだ。",
+      "background": "人口戦略の議論。",
+      "importance": "社会保障・雇用制度",
+      "japan_impact": "国内制度の議論に直結する。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "具体的影響は未確認。",
+      "caveats": "政府決定ではなく、年金支給年齢変更も決まっていない。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205431.html"
+          "url": "https://news.tv-asahi.co.jp/news_politics/articles/000551353.html"
         }
       ]
     },
     {
-      "id": "2026-11-29-02",
+      "id": "2026-11-30-02",
       "category": "経済・金融",
-      "date": "2026-11-28",
-      "title": "米株、AI関連銘柄を中心に反発",
-      "summary": "27日の短縮取引でS&P500が1.60％、NASDAQが2.31％上昇したと28日に報道。",
-      "background": "11月の下落後の反発。",
-      "importance": "金融市場",
-      "japan_impact": "日本の半導体関連市場にも関係する指標。",
-      "investment_impact": "個別企業の業績への影響は未確定。",
-      "work_impact": "具体的な業務影響は未確認。",
-      "caveats": "長期回復を示すものではない。",
+      "date": "2026-11-29",
+      "title": "OPECプラス、2027年生産水準の決定を先送り",
+      "summary": "29日の公式声明で、生産能力評価を基準に今後の生産水準を2027年6月6日の会合またはそれ以前に決める方針を示した。",
+      "background": "一部参加国が2027年3月末まで追加協議を求めた。",
+      "importance": "原油供給政策",
+      "japan_impact": "輸入エネルギー価格に関係する。",
+      "investment_impact": "燃料費を通じた輸送・製造業への波及経路。価格方向は未確定。",
+      "work_impact": "具体的影響は未確認。",
+      "caveats": "将来の生産量・価格は未確定。",
       "sources": [
         {
-          "label": "報道",
-          "url": "https://www.financialexpress.com/market/global-markets/ai-stocks-bounce-back-nvidia-micron-and-sandisk-lead-stock-market-rebound/4395797/"
+          "label": "公式声明",
+          "url": "https://www.opec.org/pr-detail/628-29-november-2026.html"
         }
       ]
     },
     {
-      "id": "2026-11-29-03",
-      "category": "経済・金融",
-      "date": "2026-11-28",
-      "title": "中国で低価格ダウン衣料に需要",
-      "summary": "28日のReuters報道では低価格帯の冬物衣料が売れている。",
-      "background": "雇用や所得への不安を背景とする消費動向の取材。",
-      "importance": "中国消費",
-      "japan_impact": "中国向け消費財の需要を考える材料。",
-      "investment_impact": "個別企業の業績への影響は未確定。",
-      "work_impact": "具体的な業務影響は未確認。",
-      "caveats": "個別商品から経済全体を断定できない。",
-      "sources": [
-        {
-          "label": "報道",
-          "url": "https://www.reuters.com/video/watch/idRW164027112026RP1/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-04",
+      "id": "2026-11-30-03",
       "category": "国際・地政学",
-      "date": "2026-11-28",
-      "title": "台湾地方選、与党が勢力拡大も台北は野党維持",
-      "summary": "28日の地方選で民進党が支配自治体を増やし、台北では国民党現職が勝利したと報道。",
-      "background": "選挙戦では交通や環境など地域課題が中心だった。",
-      "importance": "東アジア政治",
-      "japan_impact": "台湾情勢を把握する材料。",
-      "investment_impact": "個別企業の業績への影響は未確定。",
-      "work_impact": "具体的な業務影響は未確認。",
-      "caveats": "総統選や対中政策の帰結は未確定。",
+      "date": "2026-11-29",
+      "title": "スペイン総選挙、右派過半数の可能性",
+      "summary": "29日のReuters報道では調査で右派が過半数を得る可能性が示された。",
+      "background": "総選挙の投票日。",
+      "importance": "欧州政治",
+      "japan_impact": "欧州政策の動向を把握する材料。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "具体的影響は未確認。",
+      "caveats": "調査であり確定開票結果ではない。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/"
-        },
-        {
-          "label": "報道",
-          "url": "https://news.tv-asahi.co.jp/news_international/articles/000551322.html"
+          "url": "https://www.reuters.com/world/europe/spains-right-appears-course-majority-election-survey-shows-2026-11-29/"
         }
       ]
     },
     {
-      "id": "2026-11-29-05",
+      "id": "2026-11-30-04",
       "category": "国際・地政学",
-      "date": "2026-11-28",
-      "title": "アルバニアで反政府デモが衝突に",
-      "summary": "28日、首相辞任を求める学生主導の抗議で衝突が起きたとReutersが報道。",
-      "background": "数カ月続く抗議活動の一環。",
-      "importance": "政治安定",
-      "japan_impact": "直接的影響は未確認。",
-      "investment_impact": "個別企業の業績への影響は未確定。",
-      "work_impact": "具体的な業務影響は未確認。",
-      "caveats": "今後の政局は不明。",
+      "date": "2026-11-29",
+      "title": "韓国大統領、中朝首脳会談の見通しに言及",
+      "summary": "29日のReuters報道で李大統領は中朝首脳会談は望ましいが予測困難と述べた。",
+      "background": "朝鮮半島の緊張緩和を巡る外交。",
+      "importance": "東アジア安全保障",
+      "japan_impact": "周辺地域の外交情勢に関係する。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "具体的影響は未確認。",
+      "caveats": "会談開催は未確定。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://www.reuters.com/world/student-led-protest-albania-turns-violent-2026-11-28/"
+          "url": "https://www.reuters.com/world/china/south-koreas-lee-says-north-korea-china-summit-hard-predict-though-desirable-2026-11-29/"
         }
       ]
     },
     {
-      "id": "2026-11-29-06",
+      "id": "2026-11-30-05",
+      "category": "国際・地政学",
+      "date": "2026-11-29",
+      "title": "イエメン和平、サウジ主導連合当局者が交渉を要求",
+      "summary": "29日、連合当局者はフーシ派が交渉に応じれば戦争終結が可能との見解を示したとReutersが報道。",
+      "background": "長期化するイエメン紛争。",
+      "importance": "中東安全保障",
+      "japan_impact": "海上輸送の安全に関係する。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "具体的影響は未確認。",
+      "caveats": "当事者の主張であり和平成立ではない。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official-2026-11-29/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-06",
       "category": "社会・産業",
-      "date": "2026-11-28",
-      "title": "日本の航空業界、2030年前後の操縦士不足に備え",
-      "summary": "28日のSCMP報道によると、航空各社は採用・訓練を強化している。",
-      "background": "退職者増加と観光需要が背景。",
-      "importance": "交通インフラ",
-      "japan_impact": "国内航空の人材確保に関係。",
-      "investment_impact": "個別企業の業績への影響は未確定。",
-      "work_impact": "具体的な業務影響は未確認。",
-      "caveats": "将来の不足規模や欠航は確定していない。",
+      "date": "2026-11-29",
+      "title": "ギリシャ・クレタ島で移民受け入れが急増",
+      "summary": "29日のReuters報道によると、ギリシャ当局は週末に1700人超が救助されたか到着したと説明。",
+      "background": "地中海の移民移動と受け入れ体制。",
+      "importance": "人道・行政対応",
+      "japan_impact": "受け入れ制度を比較する材料。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "具体的影響は未確認。",
+      "caveats": "人数は当局説明に基づく。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://www.scmp.com/week-asia/economics/article/3376089/japans-airlines-brace-looming-2030-problem-pilot-shortages"
+          "url": "https://www.reuters.com/world/greece-faces-most-difficult-migrant-influx-1700-rescued-or-arrive-near-crete-2026-11-29/"
         }
       ]
     },
     {
-      "id": "2026-11-29-07",
-      "category": "社会・産業",
-      "date": "2026-11-28",
-      "title": "フランスで生活費や女性への暴力を巡る抗議",
-      "summary": "28日、パリなどで抗議が行われ、前週より参加者が減ったとReutersが報道。",
-      "background": "生活費や学生の権利も争点。",
-      "importance": "社会動向",
-      "japan_impact": "国内への直接影響は未確認。",
-      "investment_impact": "個別企業の業績への影響は未確定。",
-      "work_impact": "具体的な業務影響は未確認。",
-      "caveats": "政策変更は確認されていない。",
-      "sources": [
-        {
-          "label": "報道",
-          "url": "https://www.reuters.com/video/watch/idRW194828112026RP1/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-08",
+      "id": "2026-11-30-07",
       "category": "テクノロジー",
-      "date": "2026-11-28",
-      "title": "英国の年金・給付関連オンラインサービスにサイバー障害",
-      "summary": "28日のReuters報道。英DWPは27日に一部サービスを予防的に停止し、定期給付・年金支払いは影響なしと発表。",
-      "background": "北アイルランド当局によると不審活動は26日に検知。",
-      "importance": "行政サービスの継続性",
-      "japan_impact": "行政システムの障害対応を考える材料。",
-      "investment_impact": "個別企業の業績への影響は未確定。",
-      "work_impact": "サービス継続計画と代替窓口の確認材料。",
-      "caveats": "侵入経路や情報流出の有無は未確認。",
+      "date": "2026-11-29",
+      "title": "Microsoft Entra関連の悪用とGL.iNetクラウド侵害を週次報告",
+      "summary": "29日のHelp Net Security週報がEntra Connect Healthの脆弱性悪用とGL.iNetクラウド侵害を取り上げた。",
+      "background": "先週の事案をまとめた続報。",
+      "importance": "認証・クラウドの安全性",
+      "japan_impact": "企業の認証基盤管理に関係する。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "認証基盤・機器のベンダー勧告を確認する材料。",
+      "caveats": "29日の新規発生ではない。個別の影響範囲・一次資料は未確認。",
       "sources": [
         {
-          "label": "当局発表",
-          "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
-        },
-        {
           "label": "報道",
-          "url": "https://www.reuters.com/business/finance/uk-pensions-department-says-it-was-targeted-cyberattack-2026-11-28/"
-        },
-        {
-          "label": "当局発表",
-          "url": "https://www.communities-ni.gov.uk/news/dfc-statement-dwp-online-services"
+          "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/"
         }
       ]
     },
     {
-      "id": "2026-11-29-09",
+      "id": "2026-11-30-08",
       "category": "テクノロジー",
-      "date": "2026-11-28",
-      "title": "Googleの計算資源追加利用に関心とマスク氏が主張",
-      "summary": "28日、マスク氏がGoogleはSpaceXの計算能力の追加利用に関心を持つとXに投稿したとReutersが報道。",
-      "background": "AI計算基盤の供給を巡る発言。",
-      "importance": "AIインフラ",
-      "japan_impact": "国内の計算資源調達にも関連する話題。",
-      "investment_impact": "個別企業の業績への影響は未確定。",
-      "work_impact": "具体的な業務影響は未確認。",
-      "caveats": "Google側の確認や契約条件はない。",
+      "date": "2026-11-29",
+      "title": "日本の造船業でフィジカルAI活用構想との報道",
+      "summary": "29日のFinancial News報道は日本の造船業でのAIロボット活用と米国との開発を取り上げた。",
+      "background": "製造現場の自動化。",
+      "importance": "産業AI",
+      "japan_impact": "国内造船の生産性に関係する。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "具体的影響は未確認。",
+      "caveats": "公式計画・実施時期は未確認。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/"
+          "url": "https://en.fnnews.com/news/202611291608548068"
         }
       ]
     }
   ],
   "overseas_trends": [
     {
-      "title": "行政のサイバー耐性",
-      "summary": "28日のReuters報道。英DWPは27日に一部サービスを予防的に停止し、定期給付・年金支払いは影響なしと発表。",
-      "japan_comparison": "日本の行政サービスでも継続性と代替手段が比較論点。",
-      "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+      "title": "エネルギー供給",
+      "summary": "OPECプラスは生産水準の決定を先送り。",
+      "japan_comparison": "日本では輸入燃料費への波及が比較論点。",
+      "url": "https://www.opec.org/pr-detail/628-29-november-2026.html"
     },
     {
-      "title": "航空人材",
-      "summary": "28日のSCMP報道によると、航空各社は採用・訓練を強化している。",
-      "japan_comparison": "世界的な人材不足に加え、日本では人口高齢化が課題と報じられた。",
-      "url": "https://www.scmp.com/week-asia/economics/article/3376089/japans-airlines-brace-looming-2030-problem-pilot-shortages"
+      "title": "移民受け入れ",
+      "summary": "ギリシャで週末の到着・救助が増加。",
+      "japan_comparison": "日本との制度・人数の定量比較は未実施。",
+      "url": "https://www.reuters.com/world/greece-faces-most-difficult-migrant-influx-1700-rescued-or-arrive-near-crete-2026-11-29/"
     },
     {
-      "title": "消費の価格志向",
-      "summary": "28日のReuters報道では低価格帯の冬物衣料が売れている。",
-      "japan_comparison": "日本との定量比較は未実施。",
-      "url": "https://www.reuters.com/video/watch/idRW164027112026RP1/"
+      "title": "認証基盤の安全性",
+      "summary": "海外専門媒体が認証関連脆弱性悪用を週報で整理。",
+      "japan_comparison": "国内企業も利用製品の勧告確認が必要。",
+      "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/"
     }
   ],
-  "github_trending": []
+  "github_trending": [
+    {
+      "repo": "obra/superpowers",
+      "name": "obra/superpowers",
+      "title": "obra/superpowers",
+      "description": "開発エージェント向けスキル",
+      "stars_today": 825,
+      "daily_stars": 825,
+      "weekly_stars": null,
+      "url": "https://github.com/obra/superpowers",
+      "source": "https://github.com/trending",
+      "summary": "開発エージェント向けスキル。日次+825、週次未確認。"
+    },
+    {
+      "repo": "mjmirza/app-store-compliance",
+      "name": "mjmirza/app-store-compliance",
+      "title": "mjmirza/app-store-compliance",
+      "description": "アプリ審査対応",
+      "stars_today": 717,
+      "daily_stars": 717,
+      "weekly_stars": null,
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "source": "https://github.com/trending",
+      "summary": "アプリ審査対応。日次+717、週次未確認。"
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "name": "firecrawl/firecrawl",
+      "title": "firecrawl/firecrawl",
+      "description": "Web情報取得",
+      "stars_today": 657,
+      "daily_stars": 657,
+      "weekly_stars": null,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "https://github.com/trending",
+      "summary": "Web情報取得。日次+657、週次未確認。"
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "name": "HKUDS/CLI-Anything",
+      "title": "HKUDS/CLI-Anything",
+      "description": "CLI連携",
+      "stars_today": 617,
+      "daily_stars": 617,
+      "weekly_stars": null,
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "source": "https://github.com/trending",
+      "summary": "CLI連携。日次+617、週次未確認。"
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "name": "mvanhorn/last30days-skill",
+      "title": "mvanhorn/last30days-skill",
+      "description": "情報調査スキル",
+      "stars_today": 556,
+      "daily_stars": 556,
+      "weekly_stars": null,
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "source": "https://github.com/trending",
+      "summary": "情報調査スキル。日次+556、週次未確認。"
+    }
+  ]
 }
