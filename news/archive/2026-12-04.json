@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T06:01:22+09:00",
+  "status": "3日報道8件。一次資料未確認。重大脆弱性候補を検索したが当日新規の確証なし。Trending日次5件、週次取得不可。",
+  "summary": [
+    "ガソリン補助金縮小、円安を背景に日米財務相協議予定。",
+    "米IT企業が耐量子暗号への移行を呼び掛け。",
+    "警察の失効免許情報不適切利用が11府県に。"
+  ],
+  "articles": [
+    {
+      "id": "2026-12-04-01",
+      "category": "国内政治・政策",
+      "date": "2026-12-03",
+      "title": "ガソリン補助金の段階的縮小",
+      "summary": "3日から補助金を縮小し、月内の全国平均価格を175円程度とする方針と報道。",
+      "background": "財政負担と燃料価格の両立。",
+      "importance": "家計・物流費",
+      "japan_impact": "家計・物流費に関係する。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "具体的影響は未確認。",
+      "caveats": "実際の店頭価格は地域で異なる。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://news.tv-asahi.co.jp/news_politics/articles/000552563.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-02",
+      "category": "国内政治・政策",
+      "date": "2026-12-03",
+      "title": "経済政策の機動的見直しを民間議員が提言",
+      "summary": "3日、政府の経済関連会議の民間議員が景気下振れへの対応と四半期予測の公表を提案したとReutersが報道。",
+      "background": "消費の弱さと物価上昇。",
+      "importance": "財政政策",
+      "japan_impact": "財政政策に関係する。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "具体的影響は未確認。",
+      "caveats": "追加支出の決定ではない。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/markets/asia/japan-panel-warns-risks-growth-signals-scope-spending-2026-12-03/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-03",
+      "category": "経済・金融",
+      "date": "2026-12-03",
+      "title": "円安を背景に日米財務相協議予定",
+      "summary": "3日のReuters報道では日米財務相がオンライン協議を予定。前日には1ドル161円台を記録。",
+      "background": "日米金利差と為替変動。",
+      "importance": "輸入費用",
+      "japan_impact": "輸入費用に関係する。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "具体的影響は未確認。",
+      "caveats": "協議結果や介入は未確認。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/business/japans-katayama-us-treasurys-bessent-hold-online-meeting-thursday-source-says-2026-12-03/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-04",
+      "category": "経済・金融",
+      "date": "2026-12-03",
+      "title": "アジア株上昇、米金利への警戒続く",
+      "summary": "3日のReuters市場報道ではアジア株が6営業日続伸し、米利上げ観測やAI半導体関連の不確実性が意識された。",
+      "background": "11月の売りからの回復局面。",
+      "importance": "金融市場",
+      "japan_impact": "金融市場に関係する。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "具体的影響は未確認。",
+      "caveats": "市場観測は政策決定ではない。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-05",
+      "category": "国際・地政学",
+      "date": "2026-12-03",
+      "title": "イスラエルの連立交渉が難航",
+      "summary": "3日の報道によればベネット元首相が2日に新政権への支持を撤回。",
+      "background": "総選挙後の組閣交渉。",
+      "importance": "中東外交",
+      "japan_impact": "中東外交に関係する。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "具体的影響は未確認。",
+      "caveats": "組閣結果は未確定。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000552564.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-06",
+      "category": "社会・産業",
+      "date": "2026-12-03",
+      "title": "失効免許情報の不適切利用、11府県に",
+      "summary": "3日、警察庁が神奈川以外の10府県警でも同様の扱いがあったと発表したと報道。",
+      "background": "捜査と個人情報保護。",
+      "importance": "行政の信頼",
+      "japan_impact": "行政の信頼に関係する。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "具体的影響は未確認。",
+      "caveats": "残る地域の調査は継続中。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://news.tv-asahi.co.jp/news_politics/articles/000552598.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-07",
+      "category": "テクノロジー",
+      "date": "2026-12-03",
+      "title": "米大手IT企業が耐量子暗号への移行を呼び掛け",
+      "summary": "3日の報道によれば米NSAの警告を受け、主要IT企業が共同で暗号移行を促した。",
+      "background": "AI研究の進展と長期的な暗号安全性への懸念。",
+      "importance": "認証・金融インフラ",
+      "japan_impact": "認証・金融インフラに関係する。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "利用システムや業務への適用条件を確認する材料。",
+      "caveats": "現行暗号が実際に破られたとの確認ではない。一次声明未確認。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-08",
+      "category": "テクノロジー",
+      "date": "2026-12-03",
+      "title": "NECのAIエージェント活用事例",
+      "summary": "3日のFortune報道でNECの技術責任者が財務業務の負担が約7分の1になったと説明。",
+      "background": "業務プロセスへのAI導入。",
+      "importance": "企業の生産性",
+      "japan_impact": "企業の生産性に関係する。",
+      "investment_impact": "個別企業への影響は未確定。",
+      "work_impact": "利用システムや業務への適用条件を確認する材料。",
+      "caveats": "当事者説明であり独立検証や全社への一般化は未確認。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://fortune.com/2026/12/03/nec-div-run-by-ai-agents/"
+        }
+      ]
+    }
+  ],
+  "overseas_trends": [
+    {
+      "title": "暗号移行",
+      "summary": "米IT企業が耐量子暗号への移行を呼び掛け。",
+      "japan_comparison": "国内でも暗号資産の棚卸しが比較論点。",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+    },
+    {
+      "title": "金融政策",
+      "summary": "米利上げ観測が市場で意識される。",
+      "japan_comparison": "円相場と輸入物価への波及が論点。",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
+    },
+    {
+      "title": "連立政治",
+      "summary": "イスラエルの組閣交渉が難航。",
+      "japan_comparison": "議会での多数派形成という制度上の比較論点。",
+      "url": "https://news.tv-asahi.co.jp/news_international/articles/000552564.html"
+    }
+  ],
+  "github_trending": [
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "name": "elementalsouls/Claude-BugHunter",
+      "title": "elementalsouls/Claude-BugHunter",
+      "description": "セキュリティ検証向けスキル",
+      "stars_today": 1418,
+      "daily_stars": 1418,
+      "weekly_stars": null,
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source": "https://github.com/trending",
+      "summary": "セキュリティ検証向けスキル。日次+1418、週次未確認。"
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "name": "firecrawl/firecrawl",
+      "title": "firecrawl/firecrawl",
+      "description": "Web情報取得",
+      "stars_today": 969,
+      "daily_stars": 969,
+      "weekly_stars": null,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "https://github.com/trending",
+      "summary": "Web情報取得。日次+969、週次未確認。"
+    },
+    {
+      "repo": "obra/superpowers",
+      "name": "obra/superpowers",
+      "title": "obra/superpowers",
+      "description": "開発エージェント向けスキル",
+      "stars_today": 906,
+      "daily_stars": 906,
+      "weekly_stars": null,
+      "url": "https://github.com/obra/superpowers",
+      "source": "https://github.com/trending",
+      "summary": "開発エージェント向けスキル。日次+906、週次未確認。"
+    },
+    {
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "name": "XiaoYouChR/Ghost-Downloader-3",
+      "title": "XiaoYouChR/Ghost-Downloader-3",
+      "description": "ダウンロードツール",
+      "stars_today": 834,
+      "daily_stars": 834,
+      "weekly_stars": null,
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "source": "https://github.com/trending",
+      "summary": "ダウンロードツール。日次+834、週次未確認。"
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "name": "cathrynlavery/diagram-design",
+      "title": "cathrynlavery/diagram-design",
+      "description": "図表デザイン",
+      "stars_today": 761,
+      "daily_stars": 761,
+      "weekly_stars": null,
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "source": "https://github.com/trending",
+      "summary": "図表デザイン。日次+761、週次未確認。"
+    }
+  ]
+}
