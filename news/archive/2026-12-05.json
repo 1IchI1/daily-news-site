@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T06:04:13+09:00",
+  "status": "12月4日の報道・政党発表12件。政府・企業の一次資料は未確認。脆弱性悪用報道2件。Trending日次5件、週次取得不可。",
+  "summary": [
+    "OECDが世界成長見通しを引き上げ、米雇用は予想外の減少。",
+    "OpenEMRとAcronis製品の脆弱性悪用が報じられた。",
+    "議員定数削減法案の衆院通過を政党が報告。"
+  ],
+  "articles": [
+    {
+      "id": "2026-12-05-01",
+      "category": "国内政治・政策",
+      "date": "2026-12-04",
+      "title": "議員定数削減法案が衆院通過",
+      "summary": "チームみらいが4日の会見で衆院通過を報告した。",
+      "background": "議会制度改革",
+      "importance": "議会制度改革",
+      "japan_impact": "国内での関連制度・事業への波及を確認する論点：議会制度改革",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "参院での審議・成立は別段階。",
+      "sources": [
+        {
+          "label": "政党公式",
+          "url": "https://note.com/team_mirai_jp/n/n0a7b6538857e"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-02",
+      "category": "国内政治・政策",
+      "date": "2026-12-04",
+      "title": "障害児福祉の所得制限撤廃法案を共同提出",
+      "summary": "チームみらいが4日の会見で共同提出を報告した。",
+      "background": "福祉給付の対象範囲",
+      "importance": "福祉給付の対象範囲",
+      "japan_impact": "国内での関連制度・事業への波及を確認する論点：福祉給付の対象範囲",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "法案提出は制度施行を意味しない。",
+      "sources": [
+        {
+          "label": "政党公式",
+          "url": "https://note.com/team_mirai_jp/n/n0a7b6538857e"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-03",
+      "category": "経済・金融",
+      "date": "2026-12-04",
+      "title": "OECDが世界成長見通しを上方修正",
+      "summary": "4日のロイター報道によると2026年3.2%、2027年3.3%を予測。",
+      "background": "AI投資や貿易、エネルギー供給",
+      "importance": "AI投資や貿易、エネルギー供給",
+      "japan_impact": "国内での関連制度・事業への波及を確認する論点：AI投資や貿易、エネルギー供給",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "予測であり実績ではない。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/jp/markets/japan/CYSVFWHFQ5JYJL7JO455JCIJ54-2026-12-04/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-04",
+      "category": "経済・金融",
+      "date": "2026-12-04",
+      "title": "米雇用者数が予想外に減少",
+      "summary": "4日発表の11月統計で非農業雇用は6000人減、失業率4.0%と報道。",
+      "background": "米金融政策と需要",
+      "importance": "米金融政策と需要",
+      "japan_impact": "国内での関連制度・事業への波及を確認する論点：米金融政策と需要",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "速報値は改定され得る。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000552885.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-05",
+      "category": "経済・金融",
+      "date": "2026-12-04",
+      "title": "米株下落、暗号資産も軟調",
+      "summary": "4日のロイター市場報道ではナスダックが2.19%下落、ビットコインも一時5万ドル近辺。",
+      "background": "AI関連企業と暗号技術への懸念",
+      "importance": "AI関連企業と暗号技術への懸念",
+      "japan_impact": "国内での関連制度・事業への波及を確認する論点：AI関連企業と暗号技術への懸念",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "暗号が破られた証拠ではなく、市場の反応。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-06",
+      "category": "国際・地政学",
+      "date": "2026-12-04",
+      "title": "駐ロシア大使が拘束記者との面会に言及",
+      "summary": "4日の離任会見で大使は自身が見た限り記者の体調に問題はないと説明した。",
+      "background": "領事保護と報道の自由",
+      "importance": "領事保護と報道の自由",
+      "japan_impact": "国内での関連制度・事業への波及を確認する論点：領事保護と報道の自由",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "大使の観察であり独立した医学的確認ではない。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000552890.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-07",
+      "category": "国際・地政学",
+      "date": "2026-12-04",
+      "title": "ウクライナ関係者が日本の防空支援に期待",
+      "summary": "4日の都内会見で将来の支援を求めたと報道。",
+      "background": "安全保障協力",
+      "importance": "安全保障協力",
+      "japan_impact": "国内での関連制度・事業への波及を確認する論点：安全保障協力",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "日本政府による供与決定ではない。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000552882.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-08",
+      "category": "社会・産業",
+      "date": "2026-12-04",
+      "title": "SBI証券が米国株23時間取引の開始を延期",
+      "summary": "4日の報道では株価配信の事前試験が不十分として12月中旬に延期。",
+      "background": "金融システムの運用品質",
+      "importance": "金融システムの運用品質",
+      "japan_impact": "国内での関連制度・事業への波及を確認する論点：金融システムの運用品質",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "具体的な開始日は未定。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552889.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-09",
+      "category": "社会・産業",
+      "date": "2026-12-04",
+      "title": "テスラが中国で運転支援機能を更新",
+      "summary": "4日のロイター報道で中国での運転支援更新が伝えられた。",
+      "background": "自動車ソフトウェアと規制",
+      "importance": "自動車ソフトウェアと規制",
+      "japan_impact": "国内での関連制度・事業への波及を確認する論点：自動車ソフトウェアと規制",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "具体的な業務影響は未確認。",
+      "caveats": "完全自動運転の認可とは区別する。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-10",
+      "category": "テクノロジー",
+      "date": "2026-12-04",
+      "title": "OpenEMRの脆弱性悪用が報告される",
+      "summary": "4日のCyberScoop報道ではVulnCheckが公開後24時間以内の悪用を報告。",
+      "background": "医療情報システムの安全性",
+      "importance": "医療情報システムの安全性",
+      "japan_impact": "国内での関連制度・事業への波及を確認する論点：医療情報システムの安全性",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "利用製品・運用方針との関係を確認する材料。",
+      "caveats": "被害規模と対象バージョンは一次資料未確認。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-11",
+      "category": "テクノロジー",
+      "date": "2026-12-04",
+      "title": "Acronisバックアップ製品の脆弱性悪用",
+      "summary": "4日の専門報道でCVE-2026-87887の悪用が伝えられた。",
+      "background": "バックアップ基盤の情報保護",
+      "importance": "バックアップ基盤の情報保護",
+      "japan_impact": "国内での関連制度・事業への波及を確認する論点：バックアップ基盤の情報保護",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "利用製品・運用方針との関係を確認する材料。",
+      "caveats": "対象製品と修正版はベンダー情報で確認が必要。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-12",
+      "category": "テクノロジー",
+      "date": "2026-12-04",
+      "title": "英国で人間中心のAI原則を公表",
+      "summary": "4日のロイター報道では英国王と技術企業がAI原則を公表した。",
+      "background": "AIガバナンス",
+      "importance": "AIガバナンス",
+      "japan_impact": "国内での関連制度・事業への波及を確認する論点：AIガバナンス",
+      "investment_impact": "個別企業の業績への影響は未確定。",
+      "work_impact": "利用製品・運用方針との関係を確認する材料。",
+      "caveats": "法的義務の新設とは区別する。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/"
+        }
+      ]
+    }
+  ],
+  "overseas_trends": [
+    {
+      "title": "米国の雇用",
+      "summary": "4日発表の11月統計で非農業雇用は6000人減、失業率4.0%と報道。",
+      "japan_comparison": "日米の雇用指標と金融政策の違いが比較論点。",
+      "url": "https://news.tv-asahi.co.jp/news_international/articles/000552885.html"
+    },
+    {
+      "title": "英国のAI原則",
+      "summary": "4日のロイター報道では英国王と技術企業がAI原則を公表した。",
+      "japan_comparison": "国内AIガバナンスとの比較論点。",
+      "url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/"
+    },
+    {
+      "title": "中国の運転支援",
+      "summary": "4日のロイター報道で中国での運転支援更新が伝えられた。",
+      "japan_comparison": "国内の運転支援規制との比較論点。",
+      "url": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/"
+    }
+  ],
+  "github_trending": [
+    {
+      "repo": "mattpocock/skills",
+      "name": "mattpocock/skills",
+      "title": "mattpocock/skills",
+      "description": "開発者向けスキル",
+      "stars_today": 743,
+      "daily_stars": 743,
+      "weekly_stars": null,
+      "url": "https://github.com/mattpocock/skills",
+      "source": "https://github.com/trending",
+      "summary": "開発者向けスキル。日次+743、週次未確認。"
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "name": "andrewyng/openworker",
+      "title": "andrewyng/openworker",
+      "description": "Pythonプロジェクト",
+      "stars_today": 291,
+      "daily_stars": 291,
+      "weekly_stars": null,
+      "url": "https://github.com/andrewyng/openworker",
+      "source": "https://github.com/trending",
+      "summary": "Pythonプロジェクト。日次+291、週次未確認。"
+    },
+    {
+      "repo": "cursor/plugins",
+      "name": "cursor/plugins",
+      "title": "cursor/plugins",
+      "description": "プラグイン仕様",
+      "stars_today": 279,
+      "daily_stars": 279,
+      "weekly_stars": null,
+      "url": "https://github.com/cursor/plugins",
+      "source": "https://github.com/trending",
+      "summary": "プラグイン仕様。日次+279、週次未確認。"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "name": "thesysdev/openui",
+      "title": "thesysdev/openui",
+      "description": "生成UI標準",
+      "stars_today": 222,
+      "daily_stars": 222,
+      "weekly_stars": null,
+      "url": "https://github.com/thesysdev/openui",
+      "source": "https://github.com/trending",
+      "summary": "生成UI標準。日次+222、週次未確認。"
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "name": "TauricResearch/TradingAgents",
+      "title": "TauricResearch/TradingAgents",
+      "description": "金融研究エージェント",
+      "stars_today": 212,
+      "daily_stars": 212,
+      "weekly_stars": null,
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "source": "https://github.com/trending",
+      "summary": "金融研究エージェント。日次+212、週次未確認。"
+    }
+  ]
+}
