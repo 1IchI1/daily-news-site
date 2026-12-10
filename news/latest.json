@@ -1,246 +1,230 @@
 {
-  "date": "2026-12-07",
-  "updated_at": "2026-12-07T05:57:12+09:00",
-  "status": "12月6日報道8件。一次資料未確認、週次Trending取得不可。記事の日付は報道日。",
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T05:58:13+09:00",
+  "status": "12月10日報道・発表8件。週次Trending未取得。一次資料は一部のみ確認。",
   "summary": [
-    "AI企業が暗号技術の弱点発見を説明。",
-    "米NSAのAI暗号研究制限検討が報じられた。",
-    "燃料費・物価高による介護現場の負担が報じられた。"
+    "全銀協の信用情報サービスで個人情報流出の可能性。",
+    "米11月CPIは前年比3.7％上昇と報道。",
+    "英国がAI安全基準案を公表。"
   ],
   "articles": [
     {
-      "id": "2026-12-07-01",
+      "id": "2026-12-11-01",
       "category": "国内政治・政策",
-      "date": "2026-12-06",
-      "title": "関氏の政治資金問題、問責否決後も議論",
-      "summary": "6日の報道番組が政治資金パーティー問題と消費減税・定数削減の議論を取り上げた。",
-      "background": "政治資金の透明性",
-      "importance": "政治資金の透明性",
-      "japan_impact": "国内の関連制度・サービスへの波及は未確定。",
-      "investment_impact": "個別企業の業績への影響は未確認。",
-      "work_impact": "具体的な業務影響は未確認。",
-      "caveats": "新たな制度成立を確認したものではない。",
+      "date": "2026-12-10",
+      "title": "非核三原則の例外明記を政府が調整との報道",
+      "summary": "核持ち込み容認を巡る調整が報じられた。党内にも抑止効果を疑問視する意見がある。",
+      "background": "安全保障政策と核抑止",
+      "importance": "安全保障政策と核抑止",
+      "japan_impact": "国内への具体的波及は未確定。",
+      "investment_impact": "個別企業への影響は未確認。",
+      "work_impact": "具体的影響は未確定。",
+      "caveats": "決定済みではない。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://news.tv-asahi.co.jp/news_politics/articles/000553211.html"
+          "url": "https://news.tv-asahi.co.jp/news_politics/articles/900206369.html"
         }
       ]
     },
     {
-      "id": "2026-12-07-02",
+      "id": "2026-12-11-02",
+      "category": "国内政治・政策",
+      "date": "2026-12-10",
+      "title": "維新が防衛費70兆円確保を要望",
+      "summary": "維新が首相に防衛費の確保を要望したと報じられた。",
+      "background": "防衛予算と財源",
+      "importance": "防衛予算と財源",
+      "japan_impact": "国内への具体的波及は未確定。",
+      "investment_impact": "個別企業への影響は未確認。",
+      "work_impact": "具体的影響は未確定。",
+      "caveats": "要望であり予算成立ではない。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://news.tv-asahi.co.jp/news_politics/articles/000554244.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-03",
       "category": "経済・金融",
-      "date": "2026-12-06",
-      "title": "燃料費・物価高が介護現場を圧迫",
-      "summary": "6日のテレビ朝日取材は介護事業者の費用負担と燃料補助縮小の影響を報じた。",
-      "background": "介護サービスの運営費",
-      "importance": "介護サービスの運営費",
-      "japan_impact": "国内の関連制度・サービスへの波及は未確定。",
-      "investment_impact": "個別企業の業績への影響は未確認。",
-      "work_impact": "具体的な業務影響は未確認。",
-      "caveats": "個別取材であり全国統計ではない。",
+      "date": "2026-12-10",
+      "title": "米11月CPIは前年比3.7％",
+      "summary": "10日発表の総合指数は3.7％、食品・エネルギー除く指数は2.9％上昇と報じられた。",
+      "background": "金融政策と物価",
+      "importance": "金融政策と物価",
+      "japan_impact": "米金利・為替を通じた波及に注意。",
+      "investment_impact": "個別企業への影響は未確認。",
+      "work_impact": "具体的影響は未確定。",
+      "caveats": "一次統計の数値は直接未確認。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://news.tv-asahi.co.jp/news_economy/articles/000553198.html"
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000554313.html"
         }
       ]
     },
     {
-      "id": "2026-12-07-03",
+      "id": "2026-12-11-04",
       "category": "国際・地政学",
-      "date": "2026-12-06",
-      "title": "イスラエル首相がガザでの軍事作戦を発表",
-      "summary": "6日、首相と国防相が共同声明を出したと報じられた。",
-      "background": "中東情勢と連立交渉",
-      "importance": "中東情勢と連立交渉",
-      "japan_impact": "国内の関連制度・サービスへの波及は未確定。",
-      "investment_impact": "個別企業の業績への影響は未確認。",
-      "work_impact": "具体的な業務影響は未確認。",
-      "caveats": "当事者の説明と独立確認は区別する。",
+      "date": "2026-12-10",
+      "title": "北朝鮮が2日連続でミサイル発射と韓国軍",
+      "summary": "韓国軍は10日の発射を発表し、米韓が分析を進めていると報じられた。",
+      "background": "東アジアの安全保障",
+      "importance": "東アジアの安全保障",
+      "japan_impact": "国内への具体的波及は未確定。",
+      "investment_impact": "個別企業への影響は未確認。",
+      "work_impact": "具体的影響は未確定。",
+      "caveats": "韓国軍の説明。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://news.tv-asahi.co.jp/news_international/articles/000553212.html"
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000554219.html"
         }
       ]
     },
     {
-      "id": "2026-12-07-04",
+      "id": "2026-12-11-05",
       "category": "国際・地政学",
-      "date": "2026-12-06",
-      "title": "パキスタン鉱山襲撃の続報",
-      "summary": "5日に発生した鉱山施設襲撃について、人質救出と外国人を含む犠牲者が報じられた。",
-      "background": "資源開発と現地の安全",
-      "importance": "資源開発と現地の安全",
-      "japan_impact": "国内の関連制度・サービスへの波及は未確定。",
-      "investment_impact": "個別企業の業績への影響は未確認。",
-      "work_impact": "具体的な業務影響は未確認。",
-      "caveats": "当局発表の独立確認は未実施。",
+      "date": "2026-12-10",
+      "title": "ノーベル平和賞授賞式で国際司法への圧力を批判",
+      "summary": "ピレイ氏が10日の演説で米国のICC制裁を批判したと報じられた。",
+      "background": "国際司法と法の支配",
+      "importance": "国際司法と法の支配",
+      "japan_impact": "国内への具体的波及は未確定。",
+      "investment_impact": "個別企業への影響は未確認。",
+      "work_impact": "具体的影響は未確定。",
+      "caveats": "受賞者の主張と法的評価は区別する。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://news.tv-asahi.co.jp/news_international/articles/000553209.html"
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000554318.html"
         }
       ]
     },
     {
-      "id": "2026-12-07-05",
+      "id": "2026-12-11-06",
       "category": "社会・産業",
-      "date": "2026-12-06",
-      "title": "DoorDashの情報流出に関する続報",
-      "summary": "6日の報道によると、同社はAIを利用した侵入で一部の利用者情報が流出したと説明した。",
-      "background": "配送プラットフォームの個人情報保護",
-      "importance": "配送プラットフォームの個人情報保護",
-      "japan_impact": "国内の関連制度・サービスへの波及は未確定。",
-      "investment_impact": "個別企業の業績への影響は未確認。",
-      "work_impact": "具体的な業務影響は未確認。",
-      "caveats": "侵入は11月に発覚。被害人数と手法の詳細は未確認。",
+      "date": "2026-12-10",
+      "title": "全銀協の信用情報サービスに不正アクセス",
+      "summary": "全銀協は10日、9日に検知した不正アクセスで個人情報が流出した可能性を公表。報道では約12万4千人、うち約8千人の借入情報が対象となり得る。",
+      "background": "金融個人情報とサービス継続",
+      "importance": "金融個人情報とサービス継続",
+      "japan_impact": "国内利用者への影響を調査中。",
+      "investment_impact": "個別企業への影響は未確認。",
+      "work_impact": "外部公開システムや供給網の管理を点検する材料。",
+      "caveats": "流出確定ではなく調査中。センター本体とは独立したシステム。",
       "sources": [
         {
+          "label": "全銀協発表",
+          "url": "https://www.zenginkyo.or.jp/news/2026/n121001/"
+        },
+        {
           "label": "報道",
-          "url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack"
+          "url": "https://www.sbbit.jp/article/fj/189198"
         }
       ]
     },
     {
-      "id": "2026-12-07-06",
+      "id": "2026-12-11-07",
       "category": "テクノロジー",
-      "date": "2026-12-06",
-      "title": "AI企業が暗号技術の弱点発見を説明",
-      "summary": "APの6日報道によるとAnthropicとOpenAIは未公開モデルが暗号の基礎となる数学的問題の弱点を発見したと説明し、直ちに一般への脅威となるものではないとした。",
-      "background": "暗号移行とAIの安全性",
-      "importance": "暗号移行とAIの安全性",
-      "japan_impact": "国内の関連制度・サービスへの波及は未確定。",
-      "investment_impact": "個別企業の業績への影響は未確認。",
-      "work_impact": "関連する情報セキュリティ対策の確認材料。",
-      "caveats": "現行暗号が実際に破られたとの確認ではない。企業一次資料未確認。",
+      "date": "2026-12-10",
+      "title": "英国がAI安全基準案を公表",
+      "summary": "ロイターによると英国AI安全機関は異常時の介入、透明性、リスク評価に関する自主基準案を公表した。",
+      "background": "高度AIの国際ガバナンス",
+      "importance": "高度AIの国際ガバナンス",
+      "japan_impact": "国内への具体的波及は未確定。",
+      "investment_impact": "個別企業への影響は未確認。",
+      "work_impact": "AI導入時のリスク評価の参考。",
+      "caveats": "法的拘束力のある国際合意ではない。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592"
+          "url": "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/"
         }
       ]
     },
     {
-      "id": "2026-12-07-07",
+      "id": "2026-12-11-08",
       "category": "テクノロジー",
-      "date": "2026-12-06",
-      "title": "米NSAがAI暗号研究の制限を検討との報道",
-      "summary": "ロイターは6日、NSAがAIを用いた暗号研究への制限を検討していると報じた。",
-      "background": "研究公開と安全保障",
-      "importance": "研究公開と安全保障",
-      "japan_impact": "国内の関連制度・サービスへの波及は未確定。",
-      "investment_impact": "個別企業の業績への影響は未確認。",
-      "work_impact": "関連する情報セキュリティ対策の確認材料。",
-      "caveats": "決定済みの規制ではない。",
+      "date": "2026-12-10",
+      "title": "米空軍がソフトウェア配信基盤を制限との報道",
+      "summary": "ロイターは中国由来のコード発見を受けた配信基盤の制限を関係者情報として報じた。",
+      "background": "ソフトウェア供給網の安全性",
+      "importance": "ソフトウェア供給網の安全性",
+      "japan_impact": "国内への具体的波及は未確定。",
+      "investment_impact": "個別企業への影響は未確認。",
+      "work_impact": "外部公開システムや供給網の管理を点検する材料。",
+      "caveats": "独立確認や攻撃成立の確認はない。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-08",
-      "category": "テクノロジー",
-      "date": "2026-12-06",
-      "title": "米政府機関へのAI利用侵入疑惑",
-      "summary": "6日のThe Next WebはNYT報道を引用し、中国関連の攻撃者による米政府機関への侵入疑惑を伝えた。",
-      "background": "政府情報システムの防御",
-      "importance": "政府情報システムの防御",
-      "japan_impact": "国内の関連制度・サービスへの波及は未確定。",
-      "investment_impact": "個別企業の業績への影響は未確認。",
-      "work_impact": "関連する情報セキュリティ対策の確認材料。",
-      "caveats": "二次報道であり、政府の直接確認は未取得。",
-      "sources": [
-        {
-          "label": "報道",
-          "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
+          "url": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/"
         }
       ]
     }
   ],
   "overseas_trends": [
     {
-      "title": "米国の暗号移行",
-      "summary": "APの6日報道によるとAnthropicとOpenAIは未公開モデルが暗号の基礎となる数学的問題の弱点を発見したと説明し、直ちに一般への脅威となるものではないとした。",
-      "japan_comparison": "国内の暗号移行計画との比較論点。",
-      "url": "https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592"
+      "title": "英国のAI安全基準",
+      "summary": "ロイターによると英国AI安全機関は異常時の介入、透明性、リスク評価に関する自主基準案を公表した。",
+      "japan_comparison": "国内AI導入時の評価・監査との比較材料。制度の同等性は未確認。",
+      "url": "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/"
     },
     {
-      "title": "パキスタンの資源開発安全性",
-      "summary": "5日に発生した鉱山施設襲撃について、人質救出と外国人を含む犠牲者が報じられた。",
-      "japan_comparison": "日本企業の海外資源事業における安全管理との比較論点。",
-      "url": "https://news.tv-asahi.co.jp/news_international/articles/000553209.html"
+      "title": "米国の物価",
+      "summary": "10日発表の総合指数は3.7％、食品・エネルギー除く指数は2.9％上昇と報じられた。",
+      "japan_comparison": "日本とは物価構成や金融政策が異なるため単純比較できない。",
+      "url": "https://news.tv-asahi.co.jp/news_international/articles/000554313.html"
     },
     {
-      "title": "米国の配送サービス情報保護",
-      "summary": "6日の報道によると、同社はAIを利用した侵入で一部の利用者情報が流出したと説明した。",
-      "japan_comparison": "国内配送サービスの個人情報保護との比較論点。",
-      "url": "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack"
+      "title": "米国のソフトウェア供給網",
+      "summary": "ロイターは中国由来のコード発見を受けた配信基盤の制限を関係者情報として報じた。",
+      "japan_comparison": "国内調達でも依存関係の把握が論点となる。",
+      "url": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/"
     }
   ],
   "github_trending": [
     {
-      "repo": "RinDig/icm-architect",
-      "name": "RinDig/icm-architect",
-      "title": "RinDig/icm-architect",
-      "description": "エージェント向けフォルダ構成設計",
-      "stars_today": 2810,
-      "daily_stars": 2810,
-      "weekly_stars": null,
-      "url": "https://github.com/RinDig/icm-architect",
-      "source": "https://github.com/trending",
-      "summary": "エージェント向けフォルダ構成設計。日次+2810、週次未取得。"
+      "name": "hindsightai/hindsight",
+      "star_gain": 2236,
+      "purpose": "エージェントの記憶",
+      "period": "daily",
+      "url": "https://github.com/hindsightai/hindsight",
+      "source": "https://github.com/trending"
     },
     {
-      "repo": "Niko1221/Strata",
-      "name": "Niko1221/Strata",
-      "title": "Niko1221/Strata",
-      "description": "ローカルAI推論",
-      "stars_today": 1171,
-      "daily_stars": 1171,
-      "weekly_stars": null,
-      "url": "https://github.com/Niko1221/Strata",
-      "source": "https://github.com/trending",
-      "summary": "ローカルAI推論。日次+1171、週次未取得。"
+      "name": "magnitudedev/magnitude",
+      "star_gain": 1750,
+      "purpose": "ローカル推論エンジン",
+      "period": "daily",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "https://github.com/trending"
     },
     {
-      "repo": "thesysdev/openui",
-      "name": "thesysdev/openui",
-      "title": "thesysdev/openui",
-      "description": "生成UI標準",
-      "stars_today": 1055,
-      "daily_stars": 1055,
-      "weekly_stars": null,
-      "url": "https://github.com/thesysdev/openui",
-      "source": "https://github.com/trending",
-      "summary": "生成UI標準。日次+1055、週次未取得。"
+      "name": "PurpleDoubleD/locally-uncensored",
+      "star_gain": 1094,
+      "purpose": "ローカルAI環境",
+      "period": "daily",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "source": "https://github.com/trending"
     },
     {
-      "repo": "debpalash/VoiceStudio",
-      "name": "debpalash/VoiceStudio",
-      "title": "debpalash/VoiceStudio",
-      "description": "ローカル音声生成・編集",
-      "stars_today": 736,
-      "daily_stars": 736,
-      "weekly_stars": null,
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "source": "https://github.com/trending",
-      "summary": "ローカル音声生成・編集。日次+736、週次未取得。"
+      "name": "zed-industries/gpui",
+      "star_gain": 918,
+      "purpose": "Rust UIフレームワーク",
+      "period": "daily",
+      "url": "https://github.com/zed-industries/gpui",
+      "source": "https://github.com/trending"
     },
     {
-      "repo": "Infisical/infisical",
-      "name": "Infisical/infisical",
-      "title": "Infisical/infisical",
-      "description": "秘密情報・証明書管理",
-      "stars_today": 702,
-      "daily_stars": 702,
-      "weekly_stars": null,
-      "url": "https://github.com/Infisical/infisical",
-      "source": "https://github.com/trending",
-      "summary": "秘密情報・証明書管理。日次+702、週次未取得。"
+      "name": "langbot-app/LangBot",
+      "star_gain": 845,
+      "purpose": "メッセージング向けAIボット基盤",
+      "period": "daily",
+      "url": "https://github.com/langbot-app/LangBot",
+      "source": "https://github.com/trending"
     }
   ]
 }
