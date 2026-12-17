@@ -1,229 +1,263 @@
 {
-  "date": "2026-12-11",
-  "updated_at": "2026-12-11T05:58:13+09:00",
-  "status": "12月10日報道・発表8件。週次Trending未取得。一次資料は一部のみ確認。",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T06:02:16+09:00",
+  "status": "12月17日報道・発表10件。一次資料は一部のみ、週次Trending未取得。報道時刻の一部は未確認。",
   "summary": [
-    "全銀協の信用情報サービスで個人情報流出の可能性。",
-    "米11月CPIは前年比3.7％上昇と報道。",
-    "英国がAI安全基準案を公表。"
+    "27年度予算案140兆円超との報道。",
+    "米中貿易休戦の延長方針。",
+    "PHPが重大な脆弱性に対応する更新を公開。"
   ],
   "articles": [
     {
-      "id": "2026-12-11-01",
+      "id": "2026-12-18-01",
       "category": "国内政治・政策",
-      "date": "2026-12-10",
-      "title": "非核三原則の例外明記を政府が調整との報道",
-      "summary": "核持ち込み容認を巡る調整が報じられた。党内にも抑止効果を疑問視する意見がある。",
-      "background": "安全保障政策と核抑止",
-      "importance": "安全保障政策と核抑止",
-      "japan_impact": "国内への具体的波及は未確定。",
+      "date": "2026-12-17",
+      "title": "27年度予算案140兆円超との報道",
+      "summary": "共同通信は17日、一般会計歳出が140兆円を超える方向と報じた。",
+      "background": "防衛費や官民投資の拡大",
+      "importance": "財政規模と財源",
+      "japan_impact": "税・公共支出に関係",
       "investment_impact": "個別企業への影響は未確認。",
       "work_impact": "具体的影響は未確定。",
-      "caveats": "決定済みではない。",
+      "caveats": "予算案は未確定。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://news.tv-asahi.co.jp/news_politics/articles/900206369.html"
+          "url": "https://news.livedoor.com/article/detail/33086492/"
         }
       ]
     },
     {
-      "id": "2026-12-11-02",
+      "id": "2026-12-18-02",
       "category": "国内政治・政策",
-      "date": "2026-12-10",
-      "title": "維新が防衛費70兆円確保を要望",
-      "summary": "維新が首相に防衛費の確保を要望したと報じられた。",
-      "background": "防衛予算と財源",
-      "importance": "防衛予算と財源",
-      "japan_impact": "国内への具体的波及は未確定。",
+      "date": "2026-12-17",
+      "title": "東京都の税収再配分拡大",
+      "summary": "17日付の報道では、地域間の税収格差を縮める措置が進められている。",
+      "background": "地方財政",
+      "importance": "自治体間の財源配分",
+      "japan_impact": "自治体財政に関係",
       "investment_impact": "個別企業への影響は未確認。",
       "work_impact": "具体的影響は未確定。",
-      "caveats": "要望であり予算成立ではない。",
+      "caveats": "制度詳細は未確認。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://news.tv-asahi.co.jp/news_politics/articles/000554244.html"
+          "url": "https://www.japantimes.co.jp/morearticles/japan/politics/%3Fpgno%3D97/"
         }
       ]
     },
     {
-      "id": "2026-12-11-03",
+      "id": "2026-12-18-03",
       "category": "経済・金融",
-      "date": "2026-12-10",
-      "title": "米11月CPIは前年比3.7％",
-      "summary": "10日発表の総合指数は3.7％、食品・エネルギー除く指数は2.9％上昇と報じられた。",
-      "background": "金融政策と物価",
-      "importance": "金融政策と物価",
-      "japan_impact": "米金利・為替を通じた波及に注意。",
+      "date": "2026-12-17",
+      "title": "税収90兆円台の見通し",
+      "summary": "政府関係者によると今年度税収は当初見込み83.7兆円余りを上回る見通し。",
+      "background": "法人税収など",
+      "importance": "財政見通し",
+      "japan_impact": "国債発行計画に関係",
       "investment_impact": "個別企業への影響は未確認。",
       "work_impact": "具体的影響は未確定。",
-      "caveats": "一次統計の数値は直接未確認。",
+      "caveats": "実績ではなく見通し。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://news.tv-asahi.co.jp/news_international/articles/000554313.html"
+          "url": "https://news.ksb.co.jp/ann/article/17140986"
         }
       ]
     },
     {
-      "id": "2026-12-11-04",
+      "id": "2026-12-18-04",
+      "category": "経済・金融",
+      "date": "2026-12-17",
+      "title": "日米の為替協調方針は不変と財務相",
+      "summary": "片山財務相は17日、G7財務相会合後に日米の為替に関する合意に変更はないと述べたとロイターが報じた。",
+      "background": "円相場の変動",
+      "importance": "輸入価格と金融政策",
+      "japan_impact": "為替動向に関係",
+      "investment_impact": "個別企業への影響は未確認。",
+      "work_impact": "具体的影響は未確定。",
+      "caveats": "介入実施の発表ではない。",
+      "sources": [
+        {
+          "label": "報道",
+          "url": "https://www.reuters.com/world/asia-pacific/japan-finance-minister-says-fx-commitments-with-us-unchanged-2026-12-17/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-05",
       "category": "国際・地政学",
-      "date": "2026-12-10",
-      "title": "北朝鮮が2日連続でミサイル発射と韓国軍",
-      "summary": "韓国軍は10日の発射を発表し、米韓が分析を進めていると報じられた。",
-      "background": "東アジアの安全保障",
-      "importance": "東アジアの安全保障",
-      "japan_impact": "国内への具体的波及は未確定。",
+      "date": "2026-12-17",
+      "title": "米中貿易休戦の延長方針",
+      "summary": "中国商務省報道官が17日、翌年1月に期限を迎える休戦の延長方針を説明したと報じられた。",
+      "background": "関税・重要鉱物規制",
+      "importance": "国際供給網",
+      "japan_impact": "調達環境に関係",
       "investment_impact": "個別企業への影響は未確認。",
       "work_impact": "具体的影響は未確定。",
-      "caveats": "韓国軍の説明。",
+      "caveats": "延長期間は未公表。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://news.tv-asahi.co.jp/news_international/articles/000554219.html"
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000556009.html"
         }
       ]
     },
     {
-      "id": "2026-12-11-05",
+      "id": "2026-12-18-06",
       "category": "国際・地政学",
-      "date": "2026-12-10",
-      "title": "ノーベル平和賞授賞式で国際司法への圧力を批判",
-      "summary": "ピレイ氏が10日の演説で米国のICC制裁を批判したと報じられた。",
-      "background": "国際司法と法の支配",
-      "importance": "国際司法と法の支配",
-      "japan_impact": "国内への具体的波及は未確定。",
+      "date": "2026-12-17",
+      "title": "中国が日本と台湾の経済協定に抗議",
+      "summary": "中国外務省は17日、日本に申し入れたと説明したとロイターが報じた。",
+      "background": "台湾を巡る外交",
+      "importance": "東アジアの経済関係",
+      "japan_impact": "対中・対台湾関係に関係",
       "investment_impact": "個別企業への影響は未確認。",
       "work_impact": "具体的影響は未確定。",
-      "caveats": "受賞者の主張と法的評価は区別する。",
+      "caveats": "中国側の主張であり協定詳細は未確認。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://news.tv-asahi.co.jp/news_international/articles/000554318.html"
+          "url": "https://www.reuters.com/world/china-complains-japan-over-taiwan-economic-agreement-2026-12-17/"
         }
       ]
     },
     {
-      "id": "2026-12-11-06",
+      "id": "2026-12-18-07",
       "category": "社会・産業",
-      "date": "2026-12-10",
-      "title": "全銀協の信用情報サービスに不正アクセス",
-      "summary": "全銀協は10日、9日に検知した不正アクセスで個人情報が流出した可能性を公表。報道では約12万4千人、うち約8千人の借入情報が対象となり得る。",
-      "background": "金融個人情報とサービス継続",
-      "importance": "金融個人情報とサービス継続",
-      "japan_impact": "国内利用者への影響を調査中。",
+      "date": "2026-12-17",
+      "title": "日本の太陽光発電供給量が減少との分析",
+      "summary": "ロイターの17日付分析では、今年1〜11月の供給量は88.4TWh、出力抑制量は2.5TWh。",
+      "background": "送電網と需給調整",
+      "importance": "電力供給と脱炭素",
+      "japan_impact": "電力設備の整備に関係",
       "investment_impact": "個別企業への影響は未確認。",
-      "work_impact": "外部公開システムや供給網の管理を点検する材料。",
-      "caveats": "流出確定ではなく調査中。センター本体とは独立したシステム。",
+      "work_impact": "具体的影響は未確定。",
+      "caveats": "報道分析であり一次統計は未照合。",
       "sources": [
         {
-          "label": "全銀協発表",
-          "url": "https://www.zenginkyo.or.jp/news/2026/n121001/"
-        },
-        {
           "label": "報道",
-          "url": "https://www.sbbit.jp/article/fj/189198"
+          "url": "https://www.reuters.com/business/energy/japan-solar-use-drops-due-record-wasted-output-bucking-global-surge-2026-12-17/"
         }
       ]
     },
     {
-      "id": "2026-12-11-07",
+      "id": "2026-12-18-08",
       "category": "テクノロジー",
-      "date": "2026-12-10",
-      "title": "英国がAI安全基準案を公表",
-      "summary": "ロイターによると英国AI安全機関は異常時の介入、透明性、リスク評価に関する自主基準案を公表した。",
-      "background": "高度AIの国際ガバナンス",
-      "importance": "高度AIの国際ガバナンス",
-      "japan_impact": "国内への具体的波及は未確定。",
+      "date": "2026-12-17",
+      "title": "PHPが重大な脆弱性に対応する更新を公開",
+      "summary": "PHP開発チームは17日、8.2.37、8.3.38、8.4.29、8.5.14、8.6.1を公開した。",
+      "background": "前日の予告では最高深刻度Critical",
+      "importance": "広範なWeb基盤の保守",
+      "japan_impact": "国内PHP利用環境にも関係",
       "investment_impact": "個別企業への影響は未確認。",
-      "work_impact": "AI導入時のリスク評価の参考。",
-      "caveats": "法的拘束力のある国際合意ではない。",
+      "work_impact": "利用バージョンと更新状況の確認。",
+      "caveats": "重大な問題には非標準設定等の条件がある。悪用実績は未確認。",
       "sources": [
         {
-          "label": "報道",
-          "url": "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/"
+          "label": "公式発表",
+          "url": "https://www.php.net/archive/2026.php"
         }
       ]
     },
     {
-      "id": "2026-12-11-08",
+      "id": "2026-12-18-09",
       "category": "テクノロジー",
-      "date": "2026-12-10",
-      "title": "米空軍がソフトウェア配信基盤を制限との報道",
-      "summary": "ロイターは中国由来のコード発見を受けた配信基盤の制限を関係者情報として報じた。",
-      "background": "ソフトウェア供給網の安全性",
-      "importance": "ソフトウェア供給網の安全性",
-      "japan_impact": "国内への具体的波及は未確定。",
+      "date": "2026-12-17",
+      "title": "Googleの医療向けEmbeddingGemma",
+      "summary": "Googleは17日、医療情報検索向けモデルを紹介し、自社評価で検索による回答精度改善を報告した。",
+      "background": "医療情報検索とRAG",
+      "importance": "医療AIの評価",
+      "japan_impact": "国内医療AI研究にも関連",
       "investment_impact": "個別企業への影響は未確認。",
-      "work_impact": "外部公開システムや供給網の管理を点検する材料。",
-      "caveats": "独立確認や攻撃成立の確認はない。",
+      "work_impact": "具体的影響は未確定。",
+      "caveats": "自社評価であり臨床有効性の独立確認ではない。",
+      "sources": [
+        {
+          "label": "公式発表",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-10",
+      "category": "テクノロジー",
+      "date": "2026-12-17",
+      "title": "Cisco VPNの重大脆弱性悪用との報道",
+      "summary": "Security Boulevardは17日、Cisco ASA/FTDの重大なVPN脆弱性の悪用確認を報じた。",
+      "background": "境界機器のセキュリティ",
+      "importance": "ネットワーク保護",
+      "japan_impact": "国内利用組織にも関係",
+      "investment_impact": "個別企業への影響は未確認。",
+      "work_impact": "具体的影響は未確定。",
+      "caveats": "ベンダーの該当勧告は直接確認できていない。",
       "sources": [
         {
           "label": "報道",
-          "url": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/"
+          "url": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-17-2026/"
         }
       ]
     }
   ],
   "overseas_trends": [
     {
-      "title": "英国のAI安全基準",
-      "summary": "ロイターによると英国AI安全機関は異常時の介入、透明性、リスク評価に関する自主基準案を公表した。",
-      "japan_comparison": "国内AI導入時の評価・監査との比較材料。制度の同等性は未確認。",
-      "url": "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/"
+      "title": "米中の貿易休戦",
+      "summary": "中国商務省報道官が17日、翌年1月に期限を迎える休戦の延長方針を説明したと報じられた。",
+      "japan_comparison": "日本の通商政策との比較には延長条件の確認が必要。",
+      "url": "https://news.tv-asahi.co.jp/news_international/articles/000556009.html"
     },
     {
-      "title": "米国の物価",
-      "summary": "10日発表の総合指数は3.7％、食品・エネルギー除く指数は2.9％上昇と報じられた。",
-      "japan_comparison": "日本とは物価構成や金融政策が異なるため単純比較できない。",
-      "url": "https://news.tv-asahi.co.jp/news_international/articles/000554313.html"
+      "title": "タイのAI・サイバー産業評価",
+      "summary": "タイ商工会議所大学の2027年事業評価でAIとサイバーセキュリティが上位と報じられた。",
+      "japan_comparison": "日本の産業分類や評価基準とは異なり、順位の単純比較はできない。",
+      "url": "https://www.nationthailand.com/business/economy/40074748"
     },
     {
-      "title": "米国のソフトウェア供給網",
-      "summary": "ロイターは中国由来のコード発見を受けた配信基盤の制限を関係者情報として報じた。",
-      "japan_comparison": "国内調達でも依存関係の把握が論点となる。",
-      "url": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/"
+      "title": "世界と日本の太陽光発電",
+      "summary": "ロイターの分析では主要20か国の供給量が平均14％増える一方、日本は減少した。",
+      "japan_comparison": "日本では出力抑制が論点。",
+      "url": "https://www.reuters.com/business/energy/japan-solar-use-drops-due-record-wasted-output-bucking-global-surge-2026-12-17/"
     }
   ],
   "github_trending": [
     {
-      "name": "hindsightai/hindsight",
-      "star_gain": 2236,
-      "purpose": "エージェントの記憶",
+      "name": "openai/plugins",
+      "star_gain": 1238,
+      "purpose": "プラグイン",
       "period": "daily",
-      "url": "https://github.com/hindsightai/hindsight",
+      "url": "https://github.com/openai/plugins",
       "source": "https://github.com/trending"
     },
     {
-      "name": "magnitudedev/magnitude",
-      "star_gain": 1750,
-      "purpose": "ローカル推論エンジン",
+      "name": "mattpocock/skills",
+      "star_gain": 1341,
+      "purpose": "開発エージェント向けスキル",
       "period": "daily",
-      "url": "https://github.com/magnitudedev/magnitude",
+      "url": "https://github.com/mattpocock/skills",
       "source": "https://github.com/trending"
     },
     {
-      "name": "PurpleDoubleD/locally-uncensored",
-      "star_gain": 1094,
-      "purpose": "ローカルAI環境",
+      "name": "shanraisshan/claude-code-best-practice",
+      "star_gain": 1270,
+      "purpose": "開発エージェントの実践例",
       "period": "daily",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "source": "https://github.com/trending"
     },
     {
-      "name": "zed-industries/gpui",
-      "star_gain": 918,
-      "purpose": "Rust UIフレームワーク",
+      "name": "google-gemini/gemini-skills",
+      "star_gain": 242,
+      "purpose": "Gemini API向けスキル",
       "period": "daily",
-      "url": "https://github.com/zed-industries/gpui",
+      "url": "https://github.com/google-gemini/gemini-skills",
       "source": "https://github.com/trending"
     },
     {
-      "name": "langbot-app/LangBot",
-      "star_gain": 845,
-      "purpose": "メッセージング向けAIボット基盤",
+      "name": "danieldaeschle/rusty-teams",
+      "star_gain": 669,
+      "purpose": "Teamsクライアント",
       "period": "daily",
-      "url": "https://github.com/langbot-app/LangBot",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
       "source": "https://github.com/trending"
     }
   ]
